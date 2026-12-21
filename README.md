@@ -1,14 +1,14 @@
 # ModHOI — Scénario France 1936
 
-Mod pour Hearts of Iron IV qui remplace le scénario précédent par une France en 1936 avec trois voies politiques exclusives.
+Mod pour Hearts of Iron IV avec trois voies politiques exclusives en France en 1936.
 
-## Scénario
+## Chronologie
 
-- Début le **1er janvier 1936** avec le bookmark existant.
-- Le **10 janvier 1936**, un événement propose la formation de trois coalitions.
-- Les élections d’avril sont **scriptées**.
-- Le troisième choix anti-réactionnaire mène à un second événement à choix unique, puis au **coup d’État d’Ethan**.
-- Le coup d’État écarte Pierre Laval, change le régime et renomme le parti non aligné en **GPF**, avec **50 % de soutien**.
+- **1er janvier 1936** : Ethan Clément--Lory, Christophe Van Goethem et Léon Gueugneau découvrent un bug et sont téléportés dans le jeu.
+- **10 janvier 1936** : explication de la crise politique française et de l’effondrement de la gauche.
+- **30 janvier 1936** : formation des coalitions et choix définitif du personnage.
+- **30 avril 1936** : résultat scripté. Pour Léon et Christophe, le mouvement fasciste prend le pouvoir, les élections sont supprimées et Pierre Laval est remplacé par le personnage choisi avec un portrait générique.
+- La troisième voie anti-réactionnaire mène au coup d’État d’Ethan, qui prend la tête du mouvement non aligné et du GPF à **50 % de soutien**.
 
 ## Paramètres de départ
 
@@ -16,13 +16,13 @@ Mod pour Hearts of Iron IV qui remplace le scénario précédent par une France 
 - Popularité des partis : démocratie **40 %**, communisme **20 %**, fascisme **20 %**, non alignés **20 %**.
 - Passage de **8 à 12 usines militaires**.
 
-## Personnages
+## Personnages et arbres
 
-- **Léon Gueugneau** : Empire carolingien.
-- **Christophe Van Goethem** : Benelux d’abord.
-- **Ethan Clément--Lory** : Troisième Empire.
+- **Léon Gueugneau** : Empire carolingien, avec **15 focus par sous-arbre**.
+- **Christophe Van Goethem** : Benelux d’abord, avec **15 focus par sous-arbre**.
+- **Ethan Clément--Lory** : Troisième Empire, avec **20 focus par sous-arbre**.
 
-Le choix du personnage est **irréversible**. Seul l’arbre correspondant est chargé ; les deux autres restent cachés et verrouillés.
+Les sous-arbres économique, technologique, militaire et industriel sont distincts pour chaque personnage. Le choix est irréversible et seul l’arbre correspondant est chargé.
 
 ## Installation
 
@@ -34,4 +34,4 @@ Chemin Windows typique : `Documents\Paradox Interactive\Hearts of Iron IV\mod\`.
 
 ## État d’avancement
 
-Première version fonctionnelle du scénario : événements, paramètres de départ, choix du personnage, changement de régime et arbres de focus de base sont implémentés. Les **15 à 20 focus par sous-arbre** et certaines mécaniques d’expansion restent à compléter. Les portraits restent provisoires.
+Version élargie du scénario avec les événements, les paramètres de départ, le changement de régime et les grands arbres de focus. Les portraits restent provisoires et certaines mécaniques d’expansion restent narratives. Un test dans HOI4 est nécessaire.
