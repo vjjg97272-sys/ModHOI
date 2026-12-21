@@ -1,0 +1,85 @@
+focus_tree = {
+	id = french_focus
+
+	country = {
+		factor = 0
+
+		modifier = {
+			add = 10
+			tag = FRA
+		}
+	}
+
+	default = no
+	initial_show_position = { focus = MODHOI_FRA_martial_law }
+
+	focus = {
+		id = MODHOI_FRA_martial_law
+		icon = GFX_goal_generic_military_deal
+
+		x = 0
+		y = 0
+		cost = 10
+
+		available = {
+		}
+
+		completion_reward = {
+			set_occupation_law = martial_law_occupation
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_FRA_stability
+		icon = GFX_goal_generic_national_unity
+
+		x = -2
+		y = 1
+		cost = 10
+
+		prerequisite = {
+			focus = MODHOI_FRA_martial_law
+		}
+		relative_position_id = MODHOI_FRA_martial_law
+
+		available = {
+		}
+
+		completion_reward = {
+			add_stability = 0.05
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_FRA_political_power
+		icon = GFX_goal_generic_propaganda
+
+		x = 2
+		y = 1
+		cost = 10
+
+		prerequisite = {
+			focus = MODHOI_FRA_martial_law
+		}
+		relative_position_id = MODHOI_FRA_martial_law
+
+		available = {
+		}
+
+		completion_reward = {
+			add_political_power = 50
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}
