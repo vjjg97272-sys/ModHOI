@@ -16,13 +16,15 @@ Mod pour Hearts of Iron IV avec trois voies politiques exclusives en France en 1
 - Popularité des partis : démocratie **40 %**, communisme **20 %**, fascisme **20 %**, non alignés **20 %**.
 - Passage de **8 à 12 usines militaires**.
 
-## Personnages et arbres
+## Personnages et arbres politiques
 
-- **Léon Gueugneau** : Empire carolingien, avec **15 focus par sous-arbre**.
-- **Christophe Van Goethem** : Benelux d’abord, avec **15 focus par sous-arbre**.
-- **Ethan Clément--Lory** : Troisième Empire, avec **20 focus par sous-arbre**.
+- **Léon Gueugneau** : Empire carolingien.
+- **Christophe Van Goethem** : Benelux d’abord.
+- **Ethan Clément--Lory** : Troisième Empire.
 
-Les sous-arbres économique, technologique, militaire et industriel sont distincts pour chaque personnage. Le choix est irréversible et seul l’arbre correspondant est chargé.
+Pour l’instant, seuls les **arbres politiques compacts** sont conservés. Chacun contient **8 focus**, avec des durées de **2 à 3** et des récompenses plus fortes. Les sous-arbres économique, technologique, militaire et industriel ont été retirés temporairement.
+
+Le choix du personnage est **irréversible** et seul l’arbre correspondant est chargé.
 
 ## Installation
 
@@ -34,4 +36,4 @@ Chemin Windows typique : `Documents\Paradox Interactive\Hearts of Iron IV\mod\`.
 
 ## État d’avancement
 
-Version élargie du scénario avec les événements, les paramètres de départ, le changement de régime et les grands arbres de focus. Les portraits restent provisoires et certaines mécaniques d’expansion restent narratives. Un test dans HOI4 est nécessaire.
+Version compacte du scénario avec les événements, les paramètres de départ, le changement de régime et les arbres politiques resserrés. Les portraits restent provisoires. Un test dans HOI4 est nécessaire.
