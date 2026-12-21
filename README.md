@@ -1,12 +1,28 @@
-# ModHOI
+# ModHOI — Scénario France 1936
 
-Mod pour Hearts of Iron IV qui remplace l’arbre de focus actif de la France par trois focus :
+Mod pour Hearts of Iron IV qui remplace le scénario précédent par une France en 1936 avec trois voies politiques exclusives.
 
-1. **Instaurer la loi martiale**
-2. **Restaurer la stabilité** : ajoute 5 points de stabilité
-3. **Renforcer le pouvoir politique** : ajoute 50 points de pouvoir politique
+## Scénario
 
-Les deux derniers focus nécessitent le premier.
+- Début le **1er janvier 1936** avec le bookmark existant.
+- Le **10 janvier 1936**, un événement propose la formation de trois coalitions.
+- Les élections d’avril sont **scriptées**.
+- Le troisième choix anti-réactionnaire mène à un second événement à choix unique, puis au **coup d’État d’Ethan**.
+- Le coup d’État écarte Pierre Laval, change le régime et renomme le parti non aligné en **GPF**, avec **50 % de soutien**.
+
+## Paramètres de départ
+
+- **4 slots de recherche**.
+- Popularité des partis : démocratie **40 %**, communisme **20 %**, fascisme **20 %**, non alignés **20 %**.
+- Passage de **8 à 12 usines militaires**.
+
+## Personnages
+
+- **Léon Gueugneau** : Empire carolingien.
+- **Christophe Van Goethem** : Benelux d’abord.
+- **Ethan Clément--Lory** : Troisième Empire.
+
+Le choix du personnage est **irréversible**. Seul l’arbre correspondant est chargé ; les deux autres restent cachés et verrouillés.
 
 ## Installation
 
@@ -16,6 +32,6 @@ Les deux derniers focus nécessitent le premier.
 
 Chemin Windows typique : `Documents\Paradox Interactive\Hearts of Iron IV\mod\`.
 
-## Compatibilité
+## État d’avancement
 
-Le mod remplace le fichier `common/national_focus/france.txt` de la France par un arbre contenant uniquement les trois focus. Les fichiers du jeu ne sont pas modifiés : le remplacement est effectué par le dossier `ModHOI` lors du chargement du mod. Le focus de loi martiale utilise le système d’occupation introduit avec l’extension **La Résistance**.
+Première version fonctionnelle du scénario : événements, paramètres de départ, choix du personnage, changement de régime et arbres de focus de base sont implémentés. Les **15 à 20 focus par sous-arbre** et certaines mécaniques d’expansion restent à compléter. Les portraits restent provisoires.

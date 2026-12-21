@@ -1,3 +1,3 @@
 name="ModHOI"
 path="mod/ModHOI"
-version="0.1"
+version="0.2"

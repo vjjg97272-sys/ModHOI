@@ -1,0 +1,20 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			FRA = {
+				set_research_slots = 4
+				set_popularities = {
+					democratic = 40
+					communism = 20
+					fascism = 20
+					neutrality = 20
+				}
+				add_offsite_building = {
+					type = arms_factory
+					level = 4
+				}
+				country_event = modhoi_scenario.1
+			}
+		}
+	}
+}

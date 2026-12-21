@@ -1,0 +1,145 @@
+add_namespace = modhoi_scenario
+
+country_event = {
+	id = modhoi_scenario.1
+	title = modhoi_scenario.1.t
+	desc = modhoi_scenario.1.d
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = modhoi_scenario.1.a
+		country_event = {
+			id = modhoi_scenario.2
+			days = 9
+		}
+		country_event = {
+			id = modhoi_scenario.3
+			days = 91
+		}
+	}
+}
+
+country_event = {
+	id = modhoi_scenario.2
+	title = modhoi_scenario.2.t
+	desc = modhoi_scenario.2.d
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = modhoi_scenario.2.a
+		set_country_flag = modhoi_leon
+		load_focus_tree = modhoi_leon_focus
+	}
+
+	option = {
+		name = modhoi_scenario.2.b
+		set_country_flag = modhoi_christophe
+		load_focus_tree = modhoi_christophe_focus
+	}
+
+	option = {
+		name = modhoi_scenario.2.c
+		set_country_flag = modhoi_anti_reaction
+		country_event = modhoi_scenario.4
+	}
+}
+
+country_event = {
+	id = modhoi_scenario.3
+	title = modhoi_scenario.3.t
+	desc = modhoi_scenario.3.d
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		tag = FRA
+		OR = {
+			has_country_flag = modhoi_leon
+			has_country_flag = modhoi_christophe
+		}
+	}
+
+	immediate = {
+		if = {
+			limit = {
+				has_country_flag = modhoi_leon
+			}
+			add_stability = 0.05
+			add_war_support = 0.10
+			add_political_power = 100
+		}
+		if = {
+			limit = {
+				has_country_flag = modhoi_christophe
+			}
+			add_stability = -0.10
+			add_war_support = 0.15
+			add_political_power = 150
+		}
+	}
+
+	option = {
+		name = modhoi_scenario.3.a
+	}
+}
+
+country_event = {
+	id = modhoi_scenario.4
+	title = modhoi_scenario.4.t
+	desc = modhoi_scenario.4.d
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = modhoi_scenario.4.a
+		set_country_flag = modhoi_ethan
+		retire_ideology_leader = democratic
+		set_politics = {
+			ruling_party = neutrality
+			elections_allowed = no
+			name = modhoi_gpf
+			long_name = modhoi_gpf_long
+		}
+		set_party_name = {
+			ideology = neutrality
+			name = modhoi_gpf
+			long_name = modhoi_gpf_long
+		}
+		set_popularities = {
+			democratic = 20
+			communism = 10
+			fascism = 20
+			neutrality = 50
+		}
+		add_stability = -0.15
+		add_war_support = 0.05
+		add_political_power = 300
+		load_focus_tree = modhoi_ethan_focus
+	}
+}
+
+country_event = {
+	id = modhoi_scenario.5
+	title = modhoi_scenario.5.t
+	desc = modhoi_scenario.5.d
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = modhoi_scenario.5.a
+	}
+}
+
+country_event = {
+	id = modhoi_scenario.6
+	title = modhoi_scenario.6.t
+	desc = modhoi_scenario.6.d
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = modhoi_scenario.6.a
+	}
+}
