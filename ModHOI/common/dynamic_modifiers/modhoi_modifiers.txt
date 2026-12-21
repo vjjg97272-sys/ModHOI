@@ -1,7 +1,0 @@
-modhoi_factory_output = {
-	industrial_capacity_factory = 0.1
-}
-
-modhoi_research_speed = {
-	research_speed_factor = 0.1
-}

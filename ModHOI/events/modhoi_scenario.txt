@@ -173,27 +173,3 @@ country_event = {
 		load_focus_tree = modhoi_ethan_focus
 	}
 }
-
-country_event = {
-	id = modhoi_scenario.6
-	title = modhoi_scenario.6.t
-	desc = modhoi_scenario.6.d
-	is_triggered_only = yes
-	fire_only_once = yes
-
-	option = {
-		name = modhoi_scenario.6.a
-	}
-}
-
-country_event = {
-	id = modhoi_scenario.7
-	title = modhoi_scenario.7.t
-	desc = modhoi_scenario.7.d
-	is_triggered_only = yes
-	fire_only_once = yes
-
-	option = {
-		name = modhoi_scenario.7.a
-	}
-}
