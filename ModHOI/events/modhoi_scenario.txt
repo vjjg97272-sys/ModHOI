@@ -95,7 +95,7 @@ country_event = {
 			}
 			set_country_leader_portrait = {
 				ideology = fascism
-				portrait = GFX_portrait_ger_fritz_kuhn
+				portrait = GFX_portrait_ger_wilhelm_keitel
 			}
 			add_stability = 0.05
 			add_war_support = 0.10
@@ -118,7 +118,7 @@ country_event = {
 			}
 			set_country_leader_portrait = {
 				ideology = fascism
-				portrait = GFX_portrait_ger_fritz_kuhn
+				portrait = GFX_portrait_ger_alfred_jodl
 			}
 			add_stability = -0.10
 			add_war_support = 0.15
