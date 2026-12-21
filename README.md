@@ -36,4 +36,4 @@ Chemin Windows typique : `Documents\Paradox Interactive\Hearts of Iron IV\mod\`.
 
 ## État d’avancement
 
-Version compacte du scénario avec les événements, les paramètres de départ, le changement de régime et les arbres politiques resserrés. Le portrait d'Ethan Clément-Lory est personnalisé. Un test dans HOI4 est nécessaire.
+Version compacte du scénario avec les événements, les paramètres de départ, le changement de régime et les arbres politiques resserrés. Les portraits restent provisoires. Un test dans HOI4 est nécessaire.
