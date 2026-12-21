@@ -1,11 +1,11 @@
 focus_tree = {
-	id = modhoi_french_focus
+	id = french_focus
 
 	country = {
 		factor = 0
 
 		modifier = {
-			add = 20
+			add = 10
 			tag = FRA
 		}
 	}

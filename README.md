@@ -18,4 +18,4 @@ Chemin Windows typique : `Documents\Paradox Interactive\Hearts of Iron IV\mod\`.
 
 ## Compatibilité
 
-L’arbre vanilla de la France reste présent dans les fichiers du jeu, mais le nouvel arbre lui est attribué avec une priorité supérieure. Le focus de loi martiale utilise le système d’occupation introduit avec l’extension **La Résistance**.
+Le mod remplace le fichier `common/national_focus/france.txt` de la France par un arbre contenant uniquement les trois focus. Les fichiers du jeu ne sont pas modifiés : le remplacement est effectué par le dossier `ModHOI` lors du chargement du mod. Le focus de loi martiale utilise le système d’occupation introduit avec l’extension **La Résistance**.
