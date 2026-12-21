@@ -1,0 +1,4812 @@
+focus_tree = {
+
+	id = modhoi_leon_focus
+
+	country = {
+
+		factor = 0
+
+	}
+
+	default = no
+
+	initial_show_position = { focus = MODHOI_LEON_political }
+
+
+
+	focus = {
+		id = MODHOI_LEON_political
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 0
+		cost = 10
+		available = {
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_unify
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_political
+		}
+		relative_position_id = MODHOI_LEON_political
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_empire
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 2
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_unify
+		}
+		relative_position_id = MODHOI_LEON_unify
+		available = {
+		}
+		completion_reward = {
+			add_stability = 0.05
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_economic_01
+		icon = GFX_goal_generic_construct_civ_factory
+		x = -9
+		y = 4
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_political
+		}
+		relative_position_id = MODHOI_LEON_political
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_economic_02
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_economic_01
+		}
+		relative_position_id = MODHOI_LEON_economic_01
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_economic_03
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_economic_02
+		}
+		relative_position_id = MODHOI_LEON_economic_02
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_economic_04
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_economic_03
+		}
+		relative_position_id = MODHOI_LEON_economic_03
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_economic_05
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_economic_04
+		}
+		relative_position_id = MODHOI_LEON_economic_04
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_economic_06
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_economic_05
+		}
+		relative_position_id = MODHOI_LEON_economic_05
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_economic_07
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_economic_06
+		}
+		relative_position_id = MODHOI_LEON_economic_06
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_economic_08
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_economic_07
+		}
+		relative_position_id = MODHOI_LEON_economic_07
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_economic_09
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_economic_08
+		}
+		relative_position_id = MODHOI_LEON_economic_08
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_economic_10
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_economic_09
+		}
+		relative_position_id = MODHOI_LEON_economic_09
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_economic_11
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_economic_10
+		}
+		relative_position_id = MODHOI_LEON_economic_10
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_economic_12
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_economic_11
+		}
+		relative_position_id = MODHOI_LEON_economic_11
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_economic_13
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_economic_12
+		}
+		relative_position_id = MODHOI_LEON_economic_12
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_economic_14
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_economic_13
+		}
+		relative_position_id = MODHOI_LEON_economic_13
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_economic_15
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_economic_14
+		}
+		relative_position_id = MODHOI_LEON_economic_14
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_technological_01
+		icon = GFX_focus_research
+		x = -3
+		y = 4
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_political
+		}
+		relative_position_id = MODHOI_LEON_political
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_technological_02
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_technological_01
+		}
+		relative_position_id = MODHOI_LEON_technological_01
+		available = {
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_technological_03
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_technological_02
+		}
+		relative_position_id = MODHOI_LEON_technological_02
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_technological_04
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_technological_03
+		}
+		relative_position_id = MODHOI_LEON_technological_03
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_technological_05
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_technological_04
+		}
+		relative_position_id = MODHOI_LEON_technological_04
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_technological_06
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_technological_05
+		}
+		relative_position_id = MODHOI_LEON_technological_05
+		available = {
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_technological_07
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_technological_06
+		}
+		relative_position_id = MODHOI_LEON_technological_06
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_technological_08
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_technological_07
+		}
+		relative_position_id = MODHOI_LEON_technological_07
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_technological_09
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_technological_08
+		}
+		relative_position_id = MODHOI_LEON_technological_08
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_technological_10
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_technological_09
+		}
+		relative_position_id = MODHOI_LEON_technological_09
+		available = {
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_technological_11
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_technological_10
+		}
+		relative_position_id = MODHOI_LEON_technological_10
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_technological_12
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_technological_11
+		}
+		relative_position_id = MODHOI_LEON_technological_11
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_technological_13
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_technological_12
+		}
+		relative_position_id = MODHOI_LEON_technological_12
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_technological_14
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_technological_13
+		}
+		relative_position_id = MODHOI_LEON_technological_13
+		available = {
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_technological_15
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_technological_14
+		}
+		relative_position_id = MODHOI_LEON_technological_14
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_military_01
+		icon = GFX_goal_generic_army_doctrines
+		x = 3
+		y = 4
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_political
+		}
+		relative_position_id = MODHOI_LEON_political
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_military_02
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_military_01
+		}
+		relative_position_id = MODHOI_LEON_military_01
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_military_03
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_military_02
+		}
+		relative_position_id = MODHOI_LEON_military_02
+		available = {
+		}
+		completion_reward = {
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_military_04
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_military_03
+		}
+		relative_position_id = MODHOI_LEON_military_03
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_military_05
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_military_04
+		}
+		relative_position_id = MODHOI_LEON_military_04
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_military_06
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_military_05
+		}
+		relative_position_id = MODHOI_LEON_military_05
+		available = {
+		}
+		completion_reward = {
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_military_07
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_military_06
+		}
+		relative_position_id = MODHOI_LEON_military_06
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_military_08
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_military_07
+		}
+		relative_position_id = MODHOI_LEON_military_07
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_military_09
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_military_08
+		}
+		relative_position_id = MODHOI_LEON_military_08
+		available = {
+		}
+		completion_reward = {
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_military_10
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_military_09
+		}
+		relative_position_id = MODHOI_LEON_military_09
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_military_11
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_military_10
+		}
+		relative_position_id = MODHOI_LEON_military_10
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_military_12
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_military_11
+		}
+		relative_position_id = MODHOI_LEON_military_11
+		available = {
+		}
+		completion_reward = {
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_military_13
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_military_12
+		}
+		relative_position_id = MODHOI_LEON_military_12
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_military_14
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_military_13
+		}
+		relative_position_id = MODHOI_LEON_military_13
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_military_15
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_military_14
+		}
+		relative_position_id = MODHOI_LEON_military_14
+		available = {
+		}
+		completion_reward = {
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_industrial_01
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 9
+		y = 4
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_political
+		}
+		relative_position_id = MODHOI_LEON_political
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_industrial_02
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_industrial_01
+		}
+		relative_position_id = MODHOI_LEON_industrial_01
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_industrial_03
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_industrial_02
+		}
+		relative_position_id = MODHOI_LEON_industrial_02
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_industrial_04
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_industrial_03
+		}
+		relative_position_id = MODHOI_LEON_industrial_03
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_industrial_05
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_industrial_04
+		}
+		relative_position_id = MODHOI_LEON_industrial_04
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_industrial_06
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_industrial_05
+		}
+		relative_position_id = MODHOI_LEON_industrial_05
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_industrial_07
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_industrial_06
+		}
+		relative_position_id = MODHOI_LEON_industrial_06
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_industrial_08
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_industrial_07
+		}
+		relative_position_id = MODHOI_LEON_industrial_07
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_industrial_09
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_industrial_08
+		}
+		relative_position_id = MODHOI_LEON_industrial_08
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_industrial_10
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_industrial_09
+		}
+		relative_position_id = MODHOI_LEON_industrial_09
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_industrial_11
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_industrial_10
+		}
+		relative_position_id = MODHOI_LEON_industrial_10
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_industrial_12
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_industrial_11
+		}
+		relative_position_id = MODHOI_LEON_industrial_11
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_industrial_13
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_industrial_12
+		}
+		relative_position_id = MODHOI_LEON_industrial_12
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_industrial_14
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_industrial_13
+		}
+		relative_position_id = MODHOI_LEON_industrial_13
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_industrial_15
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_industrial_14
+		}
+		relative_position_id = MODHOI_LEON_industrial_14
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_benelux
+		icon = GFX_goal_generic_major_war
+		x = 0
+		y = 20
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_empire
+		}
+		relative_position_id = MODHOI_LEON_empire
+		available = {
+		}
+		completion_reward = {
+			annex_country = {
+							target = NED
+						}
+			annex_country = {
+							target = BEL
+						}
+			annex_country = {
+							target = LUX
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_LEON_emperor
+		icon = GFX_focus_wonderweapons
+		x = 0
+		y = 21
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_LEON_benelux
+		}
+		relative_position_id = MODHOI_LEON_benelux
+		available = {
+		}
+		completion_reward = {
+			add_stability = 0.05
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+}
+
+focus_tree = {
+
+	id = modhoi_christophe_focus
+
+	country = {
+
+		factor = 0
+
+	}
+
+	default = no
+
+	initial_show_position = { focus = MODHOI_CHRISTOPHE_political }
+
+
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_political
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 0
+		cost = 10
+		available = {
+		}
+		completion_reward = {
+			add_stability = -0.05
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_control
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_political
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_political
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_alliance
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 2
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_control
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_control
+		available = {
+		}
+		completion_reward = {
+			set_country_flag = modhoi_christophe_alliance
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_economic_01
+		icon = GFX_goal_generic_construct_civ_factory
+		x = -9
+		y = 4
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_political
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_political
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_economic_02
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_economic_01
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_economic_01
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_economic_03
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_economic_02
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_economic_02
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_economic_04
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_economic_03
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_economic_03
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_economic_05
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_economic_04
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_economic_04
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_economic_06
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_economic_05
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_economic_05
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_economic_07
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_economic_06
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_economic_06
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_economic_08
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_economic_07
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_economic_07
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_economic_09
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_economic_08
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_economic_08
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_economic_10
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_economic_09
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_economic_09
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_economic_11
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_economic_10
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_economic_10
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_economic_12
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_economic_11
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_economic_11
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_economic_13
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_economic_12
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_economic_12
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_economic_14
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_economic_13
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_economic_13
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_economic_15
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_economic_14
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_economic_14
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_technological_01
+		icon = GFX_focus_research
+		x = -3
+		y = 4
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_political
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_political
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_technological_02
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_technological_01
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_technological_01
+		available = {
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_technological_03
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_technological_02
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_technological_02
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_technological_04
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_technological_03
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_technological_03
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_technological_05
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_technological_04
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_technological_04
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_technological_06
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_technological_05
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_technological_05
+		available = {
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_technological_07
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_technological_06
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_technological_06
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_technological_08
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_technological_07
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_technological_07
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_technological_09
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_technological_08
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_technological_08
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_technological_10
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_technological_09
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_technological_09
+		available = {
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_technological_11
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_technological_10
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_technological_10
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_technological_12
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_technological_11
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_technological_11
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_technological_13
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_technological_12
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_technological_12
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_technological_14
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_technological_13
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_technological_13
+		available = {
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_technological_15
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_technological_14
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_technological_14
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_military_01
+		icon = GFX_goal_generic_army_doctrines
+		x = 3
+		y = 4
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_political
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_political
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_military_02
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_military_01
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_military_01
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_military_03
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_military_02
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_military_02
+		available = {
+		}
+		completion_reward = {
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_military_04
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_military_03
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_military_03
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_military_05
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_military_04
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_military_04
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_military_06
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_military_05
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_military_05
+		available = {
+		}
+		completion_reward = {
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_military_07
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_military_06
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_military_06
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_military_08
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_military_07
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_military_07
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_military_09
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_military_08
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_military_08
+		available = {
+		}
+		completion_reward = {
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_military_10
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_military_09
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_military_09
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_military_11
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_military_10
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_military_10
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_military_12
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_military_11
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_military_11
+		available = {
+		}
+		completion_reward = {
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_military_13
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_military_12
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_military_12
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_military_14
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_military_13
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_military_13
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_military_15
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_military_14
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_military_14
+		available = {
+		}
+		completion_reward = {
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_industrial_01
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 9
+		y = 4
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_political
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_political
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_industrial_02
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_industrial_01
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_industrial_01
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_industrial_03
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_industrial_02
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_industrial_02
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_industrial_04
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_industrial_03
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_industrial_03
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_industrial_05
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_industrial_04
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_industrial_04
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_industrial_06
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_industrial_05
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_industrial_05
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_industrial_07
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_industrial_06
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_industrial_06
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_industrial_08
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_industrial_07
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_industrial_07
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_industrial_09
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_industrial_08
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_industrial_08
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_industrial_10
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_industrial_09
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_industrial_09
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_industrial_11
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_industrial_10
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_industrial_10
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_industrial_12
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_industrial_11
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_industrial_11
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_industrial_13
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_industrial_12
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_industrial_12
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_industrial_14
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_industrial_13
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_industrial_13
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_industrial_15
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_industrial_14
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_industrial_14
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_benelux_a
+		icon = GFX_goal_generic_major_war
+		x = 0
+		y = 20
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_alliance
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_alliance
+		available = {
+		}
+		completion_reward = {
+			annex_country = {
+							target = NED
+						}
+			country_event = modhoi_scenario.6
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_benelux_b
+		icon = GFX_goal_generic_major_war
+		x = 0
+		y = 21
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_benelux_a
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_benelux_a
+		available = {
+		}
+		completion_reward = {
+			annex_country = {
+							target = BEL
+						}
+			annex_country = {
+							target = LUX
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_CHRISTOPHE_benelux_c
+		icon = GFX_goal_generic_major_war
+		x = 0
+		y = 22
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_CHRISTOPHE_benelux_b
+		}
+		relative_position_id = MODHOI_CHRISTOPHE_benelux_b
+		available = {
+		}
+		completion_reward = {
+			create_faction = MODHOI_ALLIANCE_FASCISTE
+			add_to_faction = ITA
+			add_to_faction = HUN
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+}
+
+focus_tree = {
+
+	id = modhoi_ethan_focus
+
+	country = {
+
+		factor = 0
+
+	}
+
+	default = no
+
+	initial_show_position = { focus = MODHOI_ETHAN_republic }
+
+
+
+	focus = {
+		id = MODHOI_ETHAN_republic
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 0
+		cost = 10
+		available = {
+		}
+		completion_reward = {
+			set_country_flag = modhoi_republic
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_empire
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_republic
+		}
+		relative_position_id = MODHOI_ETHAN_republic
+		available = {
+		}
+		completion_reward = {
+			set_country_flag = modhoi_empire
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_democratization
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 2
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_empire
+		}
+		relative_position_id = MODHOI_ETHAN_empire
+		available = {
+		}
+		completion_reward = {
+			set_country_flag = modhoi_democratization
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_01
+		icon = GFX_goal_generic_construct_civ_factory
+		x = -9
+		y = 4
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_republic
+		}
+		relative_position_id = MODHOI_ETHAN_republic
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_02
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_01
+		}
+		relative_position_id = MODHOI_ETHAN_economic_01
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_03
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_02
+		}
+		relative_position_id = MODHOI_ETHAN_economic_02
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_04
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_03
+		}
+		relative_position_id = MODHOI_ETHAN_economic_03
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_05
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_04
+		}
+		relative_position_id = MODHOI_ETHAN_economic_04
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_06
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_05
+		}
+		relative_position_id = MODHOI_ETHAN_economic_05
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_07
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_06
+		}
+		relative_position_id = MODHOI_ETHAN_economic_06
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_08
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_07
+		}
+		relative_position_id = MODHOI_ETHAN_economic_07
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_09
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_08
+		}
+		relative_position_id = MODHOI_ETHAN_economic_08
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_10
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_09
+		}
+		relative_position_id = MODHOI_ETHAN_economic_09
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_11
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_10
+		}
+		relative_position_id = MODHOI_ETHAN_economic_10
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_12
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_11
+		}
+		relative_position_id = MODHOI_ETHAN_economic_11
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_13
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_12
+		}
+		relative_position_id = MODHOI_ETHAN_economic_12
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_14
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_13
+		}
+		relative_position_id = MODHOI_ETHAN_economic_13
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_15
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_14
+		}
+		relative_position_id = MODHOI_ETHAN_economic_14
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_16
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_15
+		}
+		relative_position_id = MODHOI_ETHAN_economic_15
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_17
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_16
+		}
+		relative_position_id = MODHOI_ETHAN_economic_16
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_18
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_17
+		}
+		relative_position_id = MODHOI_ETHAN_economic_17
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_19
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_18
+		}
+		relative_position_id = MODHOI_ETHAN_economic_18
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_economic_20
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_economic_19
+		}
+		relative_position_id = MODHOI_ETHAN_economic_19
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_01
+		icon = GFX_focus_research
+		x = -3
+		y = 4
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_republic
+		}
+		relative_position_id = MODHOI_ETHAN_republic
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_02
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_01
+		}
+		relative_position_id = MODHOI_ETHAN_technological_01
+		available = {
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_03
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_02
+		}
+		relative_position_id = MODHOI_ETHAN_technological_02
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_04
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_03
+		}
+		relative_position_id = MODHOI_ETHAN_technological_03
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_05
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_04
+		}
+		relative_position_id = MODHOI_ETHAN_technological_04
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_06
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_05
+		}
+		relative_position_id = MODHOI_ETHAN_technological_05
+		available = {
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_07
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_06
+		}
+		relative_position_id = MODHOI_ETHAN_technological_06
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_08
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_07
+		}
+		relative_position_id = MODHOI_ETHAN_technological_07
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_09
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_08
+		}
+		relative_position_id = MODHOI_ETHAN_technological_08
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_10
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_09
+		}
+		relative_position_id = MODHOI_ETHAN_technological_09
+		available = {
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_11
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_10
+		}
+		relative_position_id = MODHOI_ETHAN_technological_10
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_12
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_11
+		}
+		relative_position_id = MODHOI_ETHAN_technological_11
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_13
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_12
+		}
+		relative_position_id = MODHOI_ETHAN_technological_12
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_14
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_13
+		}
+		relative_position_id = MODHOI_ETHAN_technological_13
+		available = {
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_15
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_14
+		}
+		relative_position_id = MODHOI_ETHAN_technological_14
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_16
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_15
+		}
+		relative_position_id = MODHOI_ETHAN_technological_15
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_17
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_16
+		}
+		relative_position_id = MODHOI_ETHAN_technological_16
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_18
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_17
+		}
+		relative_position_id = MODHOI_ETHAN_technological_17
+		available = {
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_19
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_18
+		}
+		relative_position_id = MODHOI_ETHAN_technological_18
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_technological_20
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_technological_19
+		}
+		relative_position_id = MODHOI_ETHAN_technological_19
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_research_speed
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_01
+		icon = GFX_goal_generic_army_doctrines
+		x = 3
+		y = 4
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_republic
+		}
+		relative_position_id = MODHOI_ETHAN_republic
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_02
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_01
+		}
+		relative_position_id = MODHOI_ETHAN_military_01
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_03
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_02
+		}
+		relative_position_id = MODHOI_ETHAN_military_02
+		available = {
+		}
+		completion_reward = {
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_04
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_03
+		}
+		relative_position_id = MODHOI_ETHAN_military_03
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_05
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_04
+		}
+		relative_position_id = MODHOI_ETHAN_military_04
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_06
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_05
+		}
+		relative_position_id = MODHOI_ETHAN_military_05
+		available = {
+		}
+		completion_reward = {
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_07
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_06
+		}
+		relative_position_id = MODHOI_ETHAN_military_06
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_08
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_07
+		}
+		relative_position_id = MODHOI_ETHAN_military_07
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_09
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_08
+		}
+		relative_position_id = MODHOI_ETHAN_military_08
+		available = {
+		}
+		completion_reward = {
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_10
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_09
+		}
+		relative_position_id = MODHOI_ETHAN_military_09
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_11
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_10
+		}
+		relative_position_id = MODHOI_ETHAN_military_10
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_12
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_11
+		}
+		relative_position_id = MODHOI_ETHAN_military_11
+		available = {
+		}
+		completion_reward = {
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_13
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_12
+		}
+		relative_position_id = MODHOI_ETHAN_military_12
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_14
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_13
+		}
+		relative_position_id = MODHOI_ETHAN_military_13
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_15
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_14
+		}
+		relative_position_id = MODHOI_ETHAN_military_14
+		available = {
+		}
+		completion_reward = {
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_16
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_15
+		}
+		relative_position_id = MODHOI_ETHAN_military_15
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_17
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_16
+		}
+		relative_position_id = MODHOI_ETHAN_military_16
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_18
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_17
+		}
+		relative_position_id = MODHOI_ETHAN_military_17
+		available = {
+		}
+		completion_reward = {
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_19
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_18
+		}
+		relative_position_id = MODHOI_ETHAN_military_18
+		available = {
+		}
+		completion_reward = {
+			army_experience = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_military_20
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_military_19
+		}
+		relative_position_id = MODHOI_ETHAN_military_19
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_01
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 9
+		y = 4
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_republic
+		}
+		relative_position_id = MODHOI_ETHAN_republic
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_02
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_01
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_01
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_03
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_02
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_02
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_04
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_03
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_03
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_05
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_04
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_04
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_06
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_05
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_05
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_07
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_06
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_06
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_08
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_07
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_07
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_09
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_08
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_08
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_10
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_09
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_09
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_11
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_10
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_10
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_12
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_11
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_11
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_13
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_12
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_12
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_14
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_13
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_13
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_15
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_14
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_14
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_16
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_15
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_15
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_17
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_16
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_16
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_18
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_17
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_17
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = arms_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_19
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_18
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_18
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = infra
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_industrial_20
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_industrial_19
+		}
+		relative_position_id = MODHOI_ETHAN_industrial_19
+		available = {
+		}
+		completion_reward = {
+			add_offsite_building = {
+							type = civ_factory
+							level = 1
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_expansion_west
+		icon = GFX_goal_generic_major_war
+		x = 0
+		y = 25
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_democratization
+		}
+		relative_position_id = MODHOI_ETHAN_democratization
+		available = {
+		}
+		completion_reward = {
+			annex_country = {
+							target = BEL
+						}
+			annex_country = {
+							target = LUX
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_expansion_allies
+		icon = GFX_goal_generic_major_war
+		x = 0
+		y = 26
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_expansion_west
+		}
+		relative_position_id = MODHOI_ETHAN_expansion_west
+		available = {
+		}
+		completion_reward = {
+			create_faction = MODHOI_ALLIANCE_CONTINENTALE
+			add_to_faction = ENG
+			add_to_faction = ITA
+			add_to_faction = POL
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_expansion_rhine
+		icon = GFX_goal_generic_major_war
+		x = 0
+		y = 27
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_expansion_allies
+		}
+		relative_position_id = MODHOI_ETHAN_expansion_allies
+		available = {
+		}
+		completion_reward = {
+			country_event = modhoi_scenario.7
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_democratization_reward
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 28
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_expansion_rhine
+		}
+		relative_position_id = MODHOI_ETHAN_expansion_rhine
+		available = {
+		}
+		completion_reward = {
+			add_stability = 0.10
+			add_political_power = 200
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_democratization_industry
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 29
+		cost = 10
+		prerequisite = {
+			focus = MODHOI_ETHAN_democratization_reward
+		}
+		relative_position_id = MODHOI_ETHAN_democratization_reward
+		available = {
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+							modifier = modhoi_factory_output
+						}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+}

@@ -1,12 +1,28 @@
-# ModHOI
+# ModHOI — Scénario France 1936
 
-Mod pour Hearts of Iron IV qui remplace l’arbre de focus actif de la France par trois focus :
+Mod pour Hearts of Iron IV avec trois voies politiques exclusives en France en 1936.
 
-1. **Instaurer la loi martiale**
-2. **Restaurer la stabilité** : ajoute 5 points de stabilité
-3. **Renforcer le pouvoir politique** : ajoute 50 points de pouvoir politique
+## Chronologie
 
-Les deux derniers focus nécessitent le premier.
+- **1er janvier 1936** : Ethan Clément--Lory, Christophe Van Goethem et Léon Gueugneau découvrent un bug et sont téléportés dans le jeu.
+- **10 janvier 1936** : explication de la crise politique française et de l’effondrement de la gauche.
+- **30 janvier 1936** : formation des coalitions et choix définitif du personnage.
+- **30 avril 1936** : résultat scripté. Pour Léon et Christophe, le mouvement fasciste prend le pouvoir, les élections sont supprimées et Pierre Laval est remplacé par le personnage choisi avec un portrait générique.
+- La troisième voie anti-réactionnaire mène au coup d’État d’Ethan, qui prend la tête du mouvement non aligné et du GPF à **50 % de soutien**.
+
+## Paramètres de départ
+
+- **4 slots de recherche**.
+- Popularité des partis : démocratie **40 %**, communisme **20 %**, fascisme **20 %**, non alignés **20 %**.
+- Passage de **8 à 12 usines militaires**.
+
+## Personnages et arbres
+
+- **Léon Gueugneau** : Empire carolingien, avec **15 focus par sous-arbre**.
+- **Christophe Van Goethem** : Benelux d’abord, avec **15 focus par sous-arbre**.
+- **Ethan Clément--Lory** : Troisième Empire, avec **20 focus par sous-arbre**.
+
+Les sous-arbres économique, technologique, militaire et industriel sont distincts pour chaque personnage. Le choix est irréversible et seul l’arbre correspondant est chargé.
 
 ## Installation
 
@@ -16,6 +32,6 @@ Les deux derniers focus nécessitent le premier.
 
 Chemin Windows typique : `Documents\Paradox Interactive\Hearts of Iron IV\mod\`.
 
-## Compatibilité
+## État d’avancement
 
-Le mod remplace le fichier `common/national_focus/france.txt` de la France par un arbre contenant uniquement les trois focus. Les fichiers du jeu ne sont pas modifiés : le remplacement est effectué par le dossier `ModHOI` lors du chargement du mod. Le focus de loi martiale utilise le système d’occupation introduit avec l’extension **La Résistance**.
+Version élargie du scénario avec les événements, les paramètres de départ, le changement de régime et les grands arbres de focus. Les portraits restent provisoires et certaines mécaniques d’expansion restent narratives. Un test dans HOI4 est nécessaire.
