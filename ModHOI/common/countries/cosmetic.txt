@@ -1,3 +1,4 @@
 MODHOI_ETHAN_NAVY = {
 	color = rgb { 0 32 96 }
+	color_ui = rgb { 0 48 128 }
 }
