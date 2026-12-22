@@ -382,6 +382,7 @@ focus_tree = {
 				ideology = neutrality
 				portrait = GFX_portrait_ethan
 			}
+			add_ideas = modhoi_ethan_gpf_authority
 		}
 		ai_will_do = {
 			factor = 1
@@ -403,6 +404,7 @@ focus_tree = {
 		completion_reward = {
 			add_stability = 0.05
 			add_war_support = 0.10
+			add_ideas = modhoi_ethan_martial_law
 		}
 		ai_will_do = {
 			factor = 1
@@ -428,6 +430,7 @@ focus_tree = {
 				remove_idea = FRA_disjointed_government
 				add_idea = modhoi_government_disunited_reduced
 			}
+			add_ideas = modhoi_ethan_cnt
 		}
 		ai_will_do = {
 			factor = 1
@@ -449,6 +452,7 @@ focus_tree = {
 		completion_reward = {
 			add_war_support = 0.05
 			add_stability = 0.05
+			army_experience = 25
 		}
 		ai_will_do = {
 			factor = 1
@@ -470,6 +474,7 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 50
 			add_stability = 0.05
+			add_ideas = modhoi_ethan_gtn
 		}
 		ai_will_do = {
 			factor = 1
@@ -496,6 +501,7 @@ focus_tree = {
 				remove_idea = modhoi_government_disunited_reduced
 				add_idea = modhoi_government_reunified
 			}
+			add_ideas = modhoi_ethan_charter
 		}
 		ai_will_do = {
 			factor = 1
@@ -523,6 +529,10 @@ focus_tree = {
 				}
 			}
 			add_ideas = modhoi_ethan_admin_reform
+			add_offsite_building = {
+				type = industrial_complex
+				level = 3
+			}
 		}
 		ai_will_do = {
 			factor = 1
@@ -543,6 +553,10 @@ focus_tree = {
 		}
 		completion_reward = {
 			add_ideas = modhoi_ethan_mobilization
+			add_offsite_building = {
+				type = arms_factory
+				level = 3
+			}
 		}
 		ai_will_do = {
 			factor = 1
@@ -564,6 +578,7 @@ focus_tree = {
 		completion_reward = {
 			add_ideas = modhoi_ethan_technology
 			add_political_power = 5
+			add_research_slot = 1
 		}
 		ai_will_do = {
 			factor = 1
@@ -591,6 +606,7 @@ focus_tree = {
 				add_idea = modhoi_government_united
 			}
 			set_country_flag = modhoi_ethan_economic_unlocked
+			add_manpower = 10000
 		}
 		ai_will_do = {
 			factor = 1

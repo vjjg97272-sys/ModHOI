@@ -59,4 +59,55 @@ ideas = {
 		}
 	}
 
+	modhoi_ethan_gpf_authority = {
+		allowed = {
+			always = yes
+		}
+		picture = generic_pp_unity_bonus
+		modifier = {
+			political_power_gain = 0.10
+		}
+	}
+
+	modhoi_ethan_martial_law = {
+		allowed = {
+			always = yes
+		}
+		picture = generic_disjointed_gov
+		modifier = {
+			resistance_target = -0.10
+			compliance_growth = 0.10
+		}
+	}
+
+	modhoi_ethan_cnt = {
+		allowed = {
+			always = yes
+		}
+		picture = generic_pp_unity_bonus
+		modifier = {
+			planning_speed = 0.10
+		}
+	}
+
+	modhoi_ethan_gtn = {
+		allowed = {
+			always = yes
+		}
+		picture = generic_pp_unity_bonus
+		modifier = {
+			political_power_gain = 0.05
+		}
+	}
+
+	modhoi_ethan_charter = {
+		allowed = {
+			always = yes
+		}
+		picture = generic_pp_unity_bonus
+		modifier = {
+			max_planning_factor = 0.10
+		}
+	}
+
 }
