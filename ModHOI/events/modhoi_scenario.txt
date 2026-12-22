@@ -165,7 +165,7 @@ country_event = {
 		}
 		set_country_leader_portrait = {
 			ideology = neutrality
-			portrait = GFX_portrait_ger_fritz_kuhn
+			portrait = GFX_portrait_ethan
 		}
 		add_stability = -0.15
 		add_war_support = 0.05
