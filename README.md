@@ -22,7 +22,7 @@ Mod pour Hearts of Iron IV avec trois voies politiques exclusives en France en 1
 - **Christophe Van Goethem** : Benelux d’abord.
 - **Ethan Clément--Lory** : Troisième Empire.
 
-Pour l’instant, seuls les **arbres politiques compacts** sont conservés. Chacun contient **8 focus**, avec des durées de **2 à 3** et des récompenses plus fortes. Les sous-arbres économique, technologique, militaire et industriel ont été retirés temporairement.
+Pour l’instant, les arbres de **Léon et Christophe** sont compacts avec **8 focus**. L’arbre politique d’**Ethan** en contient **10**, avec des durées de **2 à 3**. Son second arbre économique, de **20 focus**, sera ajouté ultérieurement.
 
 Le choix du personnage est **irréversible** et seul l’arbre correspondant est chargé.
 

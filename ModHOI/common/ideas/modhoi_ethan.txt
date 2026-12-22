@@ -1,0 +1,62 @@
+ideas = {
+
+	modhoi_government_disunited_reduced = {
+		allowed = {
+			always = yes
+		}
+		picture = generic_disjointed_gov
+		modifier = {
+			political_power_cost = 0.4
+			stability_factor = -0.05
+		}
+	}
+
+	modhoi_government_reunified = {
+		allowed = {
+			always = yes
+		}
+		picture = generic_pp_unity_bonus
+		modifier = {
+			stability_factor = 0.05
+		}
+	}
+
+	modhoi_government_united = {
+		allowed = {
+			always = yes
+		}
+		picture = generic_pp_unity_bonus
+		modifier = {
+			stability_factor = 0.10
+			political_power_gain = 0.10
+		}
+	}
+
+	modhoi_ethan_admin_reform = {
+		allowed = {
+			always = yes
+		}
+		modifier = {
+			production_speed_buildings_factor = 0.05
+		}
+	}
+
+	modhoi_ethan_mobilization = {
+		allowed = {
+			always = yes
+		}
+		modifier = {
+			production_speed_buildings_factor = 0.10
+		}
+	}
+
+	modhoi_ethan_technology = {
+		allowed = {
+			always = yes
+		}
+		modifier = {
+			research_speed_factor = 0.10
+		}
+	}
+
+}
