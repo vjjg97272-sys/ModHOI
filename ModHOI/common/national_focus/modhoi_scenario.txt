@@ -378,6 +378,10 @@ focus_tree = {
 		}
 		completion_reward = {
 			set_cosmetic_tag = MODHOI_ETHAN_NAVY
+			set_country_leader_portrait = {
+				ideology = neutrality
+				portrait = GFX_portrait_ethan
+			}
 		}
 		ai_will_do = {
 			factor = 1
