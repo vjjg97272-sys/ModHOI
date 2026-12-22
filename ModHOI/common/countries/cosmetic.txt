@@ -1,0 +1,3 @@
+MODHOI_ETHAN_NAVY = {
+	color = rgb { 0 32 96 }
+}

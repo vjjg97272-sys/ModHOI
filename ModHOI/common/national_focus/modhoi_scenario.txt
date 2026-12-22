@@ -377,7 +377,7 @@ focus_tree = {
 		available = {
 		}
 		completion_reward = {
-			set_country_flag = modhoi_republic
+			set_cosmetic_tag = MODHOI_ETHAN_NAVY
 		}
 		ai_will_do = {
 			factor = 1
@@ -386,8 +386,8 @@ focus_tree = {
 
 	focus = {
 		id = MODHOI_ETHAN_political_02
-		icon = GFX_goal_generic_national_unity
-		x = 0
+		icon = GFX_goal_generic_propaganda
+		x = -2
 		y = 1
 		cost = 2
 		prerequisite = {
@@ -397,7 +397,8 @@ focus_tree = {
 		available = {
 		}
 		completion_reward = {
-			set_country_flag = modhoi_empire
+			add_stability = 0.05
+			add_war_support = 0.10
 		}
 		ai_will_do = {
 			factor = 1
@@ -407,48 +408,7 @@ focus_tree = {
 	focus = {
 		id = MODHOI_ETHAN_political_03
 		icon = GFX_goal_generic_national_unity
-		x = 0
-		y = 2
-		cost = 3
-		prerequisite = {
-			focus = MODHOI_ETHAN_political_02
-		}
-		relative_position_id = MODHOI_ETHAN_political_02
-		available = {
-		}
-		completion_reward = {
-			set_country_flag = modhoi_democratization
-		}
-		ai_will_do = {
-			factor = 1
-		}
-	}
-
-	focus = {
-		id = MODHOI_ETHAN_political_04
-		icon = GFX_goal_generic_national_unity
-		x = 0
-		y = 3
-		cost = 3
-		prerequisite = {
-			focus = MODHOI_ETHAN_political_03
-		}
-		relative_position_id = MODHOI_ETHAN_political_03
-		available = {
-		}
-		completion_reward = {
-			add_stability = 0.10
-			add_political_power = 200
-		}
-		ai_will_do = {
-			factor = 1
-		}
-	}
-
-	focus = {
-		id = MODHOI_ETHAN_political_05
-		icon = GFX_goal_generic_propaganda
-		x = -2
+		x = 2
 		y = 1
 		cost = 2
 		prerequisite = {
@@ -458,7 +418,54 @@ focus_tree = {
 		available = {
 		}
 		completion_reward = {
-			add_political_power = 100
+			add_political_power = 5
+			add_stability = 0.05
+			swap_ideas = {
+				remove_idea = FRA_disjointed_government
+				add_idea = modhoi_government_disunited_reduced
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_political_04
+		icon = GFX_goal_generic_propaganda
+		x = -2
+		y = 2
+		cost = 2
+		prerequisite = {
+			focus = MODHOI_ETHAN_political_02
+		}
+		relative_position_id = MODHOI_ETHAN_political_02
+		available = {
+		}
+		completion_reward = {
+			add_war_support = 0.05
+			add_stability = 0.05
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_political_05
+		icon = GFX_goal_generic_national_unity
+		x = 2
+		y = 2
+		cost = 2
+		prerequisite = {
+			focus = MODHOI_ETHAN_political_03
+		}
+		relative_position_id = MODHOI_ETHAN_political_03
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
 		}
 		ai_will_do = {
 			factor = 1
@@ -467,18 +474,24 @@ focus_tree = {
 
 	focus = {
 		id = MODHOI_ETHAN_political_06
-		icon = GFX_goal_generic_propaganda
-		x = -2
-		y = 2
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 3
 		cost = 3
 		prerequisite = {
+			focus = MODHOI_ETHAN_political_04
 			focus = MODHOI_ETHAN_political_05
 		}
-		relative_position_id = MODHOI_ETHAN_political_05
+		relative_position_id = MODHOI_ETHAN_political_04
 		available = {
 		}
 		completion_reward = {
-			add_stability = 0.05
+			add_stability = 0.10
+			add_political_power = 100
+			swap_ideas = {
+				remove_idea = modhoi_government_disunited_reduced
+				add_idea = modhoi_government_reunified
+			}
 		}
 		ai_will_do = {
 			factor = 1
@@ -488,17 +501,24 @@ focus_tree = {
 	focus = {
 		id = MODHOI_ETHAN_political_07
 		icon = GFX_goal_generic_propaganda
-		x = 2
-		y = 1
-		cost = 2
+		x = 0
+		y = 4
+		cost = 3
 		prerequisite = {
-			focus = MODHOI_ETHAN_political_01
+			focus = MODHOI_ETHAN_political_06
 		}
-		relative_position_id = MODHOI_ETHAN_political_01
+		relative_position_id = MODHOI_ETHAN_political_06
 		available = {
 		}
 		completion_reward = {
-			add_war_support = 0.05
+			every_owned_state = {
+				add_state_modifier = {
+					modifier = {
+						local_building_slots = 10
+					}
+				}
+			}
+			add_ideas = modhoi_ethan_admin_reform
 		}
 		ai_will_do = {
 			factor = 1
@@ -508,8 +528,8 @@ focus_tree = {
 	focus = {
 		id = MODHOI_ETHAN_political_08
 		icon = GFX_goal_generic_propaganda
-		x = 2
-		y = 2
+		x = -2
+		y = 5
 		cost = 3
 		prerequisite = {
 			focus = MODHOI_ETHAN_political_07
@@ -518,7 +538,55 @@ focus_tree = {
 		available = {
 		}
 		completion_reward = {
+			add_ideas = modhoi_ethan_mobilization
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_political_09
+		icon = GFX_goal_generic_propaganda
+		x = 2
+		y = 5
+		cost = 3
+		prerequisite = {
+			focus = MODHOI_ETHAN_political_07
+		}
+		relative_position_id = MODHOI_ETHAN_political_07
+		available = {
+		}
+		completion_reward = {
+			add_ideas = modhoi_ethan_technology
+			add_political_power = 5
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	focus = {
+		id = MODHOI_ETHAN_political_10
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 6
+		cost = 3
+		prerequisite = {
+			focus = MODHOI_ETHAN_political_08
+			focus = MODHOI_ETHAN_political_09
+		}
+		relative_position_id = MODHOI_ETHAN_political_08
+		available = {
+		}
+		completion_reward = {
+			add_stability = 0.15
 			add_political_power = 200
+			swap_ideas = {
+				remove_idea = modhoi_government_reunified
+				add_idea = modhoi_government_united
+			}
+			set_country_flag = modhoi_ethan_economic_unlocked
 		}
 		ai_will_do = {
 			factor = 1
